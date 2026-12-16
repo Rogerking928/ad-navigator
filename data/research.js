@@ -9,6 +9,24 @@ window.AD_RESEARCH = {
   "source": "PubMed (NCBI E-utilities) + ClinicalTrials.gov API v2",
   "highlights": [
     {
+      "title": "The association between total IgE and treatment efficacy in atopic dermatitis: a systematic review",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Cooke S, Strege K, Kolli S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193454/",
+      "evidence": "Systematic review / meta-analysis",
+      "evidenceStars": 5
+    },
+    {
+      "title": "Indirect comparison of targeted monotherapies without corticosteroids for adults with moderate-to-severe atopic dermatitis: an updated network meta-analysis of optimal treatment targets based on AHEAD recommendations",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Silverberg JI, Hong HC, Bunick CG et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193445/",
+      "evidence": "Systematic review / meta-analysis",
+      "evidenceStars": 5
+    },
+    {
       "title": "Long-Term Outcomes of a German-Inspired Intervention on Occupational Hand Eczema Patients in Denmark: 12-Month Follow-Up of a Randomised Controlled Trial",
       "journal": "Contact dermatitis",
       "date": "2026 Dec 14",
@@ -43,144 +61,162 @@ window.AD_RESEARCH = {
       "url": "https://pubmed.ncbi.nlm.nih.gov/43161144/",
       "evidence": "Randomized controlled trial",
       "evidenceStars": 4
-    },
-    {
-      "title": "Effect of Electroacupuncture on the Gut-Skin Axis in Patients With Atopic Dermatitis and Gastrointestinal Symptoms: Protocol for a Multicenter, Randomized, Sham-Controlled Trial",
-      "journal": "JMIR research protocols",
-      "date": "2026 Dec 9",
-      "authors": "Kim MH, Park S, Park HJ et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43159702/",
-      "evidence": "Randomized controlled trial",
-      "evidenceStars": 4
-    },
-    {
-      "title": "Diagnostic Accuracy and Clinical Applicability of Criteria for Atopic Dermatitis: A Systematic Review",
-      "journal": "Dermatitis : contact, atopic, occupational, drug",
-      "date": "2026 Dec 4",
-      "authors": "Yücel MB, Ünal E, Su Küçük Ö",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139533/",
-      "evidence": "Systematic review / meta-analysis",
-      "evidenceStars": 5
     }
   ],
   "highlightsThisMonth": true,
   "papers": [
     {
-      "title": "Investigator's Global Assessment and Pruritus for Initial Screening of Uncontrolled Atopic Dermatitis at the First Specialist Visit: A Cross-Sectional Study",
-      "journal": "Dermatology and therapy",
-      "date": "2026 Dec 15",
-      "authors": "Castro-Martín J, Limeres-de la Rosa M, García-Moronta C et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43190966/",
-      "evidence": "Research article",
-      "evidenceStars": 3
-    },
-    {
-      "title": "[Indole-3-acetic acid alleviates atopic dermatitis by activating aryl hydrocarbon receptor to inhibit the keratinocyte IL-8 inflammatory]",
-      "journal": "Xi bao yu fen zi mian yi xue za zhi = Chinese journal of cellular and molecular immunology",
+      "title": "Laser Scan Microscopy in Atopic Dermatitis: Correlation With Skin Physiology and Clinical Severity",
+      "journal": "Journal of biophotonics",
       "date": "2026 Dec",
-      "authors": "Gao Y, Zhang S, Yao X",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43190558/",
+      "authors": "Celikoglu M, Yang X, Fluhr JW et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194483/",
       "evidence": "Research article",
       "evidenceStars": 3
     },
     {
-      "title": "When Eczema Is Not the Whole Story: A Case of Extensive Erythroderma",
-      "journal": "Cureus",
-      "date": "2026 Nov",
-      "authors": "Patel AF, Paracha A, Donmez Erkal IE et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43190240/",
-      "evidence": "Case report",
-      "evidenceStars": 2
-    },
-    {
-      "title": "Sexual- and gender-diverse patients and skin of color in dermatology: a scoping review",
-      "journal": "International journal of women's dermatology",
-      "date": "2026 Dec",
-      "authors": "Hua-Phan J, Russell C, Mueller K et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43190166/",
-      "evidence": "Review",
-      "evidenceStars": 3
-    },
-    {
-      "title": "Cessation of Dupilumab in Pediatric Patients With Atopic Dermatitis",
-      "journal": "The journal of pediatric pharmacology and therapeutics : JPPT : the official journal of PPAG",
-      "date": "2026 Dec",
-      "authors": "Panaghi E, Turnbull HL, Stroedecke N et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43189989/",
+      "title": "Real-world effectiveness of Lebrikizumab in atopic dermatitis patients at 6 months: results from the PPD™ CorEvitas™ AD registry in the United States and Canada",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Simpson EL, Prajapati VH, McCann W et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193455/",
       "evidence": "Research article",
       "evidenceStars": 3
     },
     {
-      "title": "Case Report: Eczema following benralizumab treatment for severe eosinophilic asthma",
-      "journal": "Frontiers in allergy",
-      "date": "2026",
-      "authors": "Min B, Ye YM",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43189494/",
-      "evidence": "Case report",
-      "evidenceStars": 2
+      "title": "The association between total IgE and treatment efficacy in atopic dermatitis: a systematic review",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Cooke S, Strege K, Kolli S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193454/",
+      "evidence": "Systematic review / meta-analysis",
+      "evidenceStars": 5
     },
     {
-      "title": "Editorial: Biologics and targeted therapies for autoimmune and auto-inflammatory dermatoses: balancing efficacy with safety and toxicity",
-      "journal": "Frontiers in immunology",
-      "date": "2026",
-      "authors": "Ghane Y, Balighi K",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43189427/",
+      "title": "Efficacy and safety of amlitelimab, a nondepleting anti-OX40 ligand antibody, in combination with topical therapy in participants with moderate-to-severe atopic dermatitis: 24-week results from the SHORE phase 3 trial",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Simpson E, Weidinger S, Cameron M et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193453/",
       "evidence": "Research article",
       "evidenceStars": 3
     },
     {
-      "title": "Dupilumab-associated ocular surface disease in pediatric atopic dermatitis: clinical features and non-invasive ocular surface assessment in a real-world cohort",
-      "journal": "Frontiers in ophthalmology",
-      "date": "2026",
-      "authors": "Mendo I, Reis J, Vaz M et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43189198/",
+      "title": "Lebrikizumab in real-world North American practice: preliminary week 24 outcomes from the ADjoy prospective observational study in moderate to severe atopic dermatitis",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Soung J, Prajapati VH, Waibel J et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193452/",
       "evidence": "Observational study",
       "evidenceStars": 3
     },
     {
-      "title": "Real-World Outcomes of Biologic Therapies in Adolescents With Atopic Dermatitis: A Multicenter Cohort Study",
-      "journal": "International journal of dermatology",
-      "date": "2026 Dec 14",
-      "authors": "Macagno N, Mastorino L, Leo F et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43188439/",
-      "evidence": "Observational study",
-      "evidenceStars": 3
-    },
-    {
-      "title": "Ligusticum chuanxiong essential oil (LCEO) attenuates atopic dermatitis-like inflammation and pruritus in mice and is associated with suppression of JAK2/STAT3 signaling",
-      "journal": "Journal of ethnopharmacology",
-      "date": "2026 Dec 14",
-      "authors": "Peng K, Zhang Y, Ru H et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186862/",
+      "title": "Exploring the immunomodulatory effects of GLP-1 receptor agonists in atopic dermatitis: a clinical and mechanistic perspective",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Dresner J, Wang J",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193451/",
       "evidence": "Research article",
       "evidenceStars": 3
     },
     {
-      "title": "Atopic dermatitis: From atopy to skin and back to atopy",
-      "journal": "The Journal of allergy and clinical immunology",
-      "date": "2026 Dec 14",
-      "authors": "Ong PY",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186827/",
+      "title": "Amlitelimab monotherapy improves clinician-reported outcomes and patient-reported outcomes in moderate-to-severe atopic dermatitis: pooled post hoc results from the phase 3 COAST 1 and COAST 2 trials",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Hong HC, Simpson E, Song EJ et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193450/",
       "evidence": "Research article",
       "evidenceStars": 3
     },
     {
-      "title": "Long-Term Outcomes of a German-Inspired Intervention on Occupational Hand Eczema Patients in Denmark: 12-Month Follow-Up of a Randomised Controlled Trial",
-      "journal": "Contact dermatitis",
-      "date": "2026 Dec 14",
-      "authors": "Dietz JB, Schwensen JFB, Quaade AS et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186654/",
-      "evidence": "Randomized controlled trial",
-      "evidenceStars": 4
+      "title": "Tralokinumab treatment in patients with atopic dermatitis and moderate-to-severe hand involvement: results from the 32-week phase 3b ADHAND trial",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Ehst B, Warren RB, Hong HC et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193449/",
+      "evidence": "Research article",
+      "evidenceStars": 3
+    },
+    {
+      "title": "Predictors of response in patients with moderate-to-severe atopic dermatitis who required more than 16 weeks to achieve EASI-75 or IGA 0/1 with continued lebrikizumab treatment: pooled results from the ADvocate phase 3 trials",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Blauvelt A, Gold LS, Silverberg JI et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193448/",
+      "evidence": "Research article",
+      "evidenceStars": 3
+    },
+    {
+      "title": "Safety of delgocitinib cream in adult patients with chronic hand eczema (CHE): pooled analysis of five phase 2b and phase 3 trials",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Bissonnette R, Agner T, Giménez-Arnau AM et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193447/",
+      "evidence": "Research article",
+      "evidenceStars": 3
+    },
+    {
+      "title": "Efficacy of amlitelimab in improving hand eczema in moderate-to-severe atopic dermatitis: results from COAST-1, COAST-2, and SHORE phase 3 trials",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Stein Gold L, Merola JF, Bunick CG et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193446/",
+      "evidence": "Research article",
+      "evidenceStars": 3
+    },
+    {
+      "title": "Indirect comparison of targeted monotherapies without corticosteroids for adults with moderate-to-severe atopic dermatitis: an updated network meta-analysis of optimal treatment targets based on AHEAD recommendations",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Silverberg JI, Hong HC, Bunick CG et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193445/",
+      "evidence": "Systematic review / meta-analysis",
+      "evidenceStars": 5
     }
   ],
   "trials": [
     {
-      "title": "A Trial to Evaluate the Efficacy and Safety of Tralokinumab in Combination With Topical Corticosteroids in Children and Infants With Moderate-to-severe Atopic Dermatitis",
+      "title": "Effects of Treatments on Atopic Dermatitis",
       "status": "Recruiting",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
+      "conditions": "Eczema, Dermatitis, Skin Diseases, Genetic",
+      "url": "https://clinicaltrials.gov/study/NCT01631617",
+      "evidence": "Registered interventional study (no results yet)",
+      "evidenceStars": 0
+    },
+    {
+      "title": "A Study to Investigate Safety and Efficacy of Tapinarof Cream, 1% in Participants Ages 3 Months to < 24 Months With Atopic Dermatitis",
+      "status": "Active Not Recruiting",
+      "date": "2026-12-16",
       "conditions": "Atopic Dermatitis",
-      "url": "https://clinicaltrials.gov/study/NCT06311682",
+      "url": "https://clinicaltrials.gov/study/NCT07265479",
+      "evidence": "Registered interventional study (no results yet)",
+      "evidenceStars": 0
+    },
+    {
+      "title": "A Study Evaluating TRIV-573 in Atopic Dermatitis",
+      "status": "Recruiting",
+      "date": "2026-12-16",
+      "conditions": "Atopic Dermatitis",
+      "url": "https://clinicaltrials.gov/study/NCT07782333",
+      "evidence": "Registered interventional study (no results yet)",
+      "evidenceStars": 0
+    },
+    {
+      "title": "Safety, Tolerability, and Pharmacokinetics of GR1802 Injection in Adolescents and Children With Moderate-to-Severe Atopic Dermatitis",
+      "status": "Active Not Recruiting",
+      "date": "2026-12-16",
+      "conditions": "Atopic Dermatitis (AD)",
+      "url": "https://clinicaltrials.gov/study/NCT07997678",
+      "evidence": "Registered interventional study (no results yet)",
+      "evidenceStars": 0
+    },
+    {
+      "title": "Improved Child Nutrition and Development Through Social Transfers",
+      "status": "Recruiting",
+      "date": "2026-12-16",
+      "conditions": "Breastfeeding, Breastfeeding Education, Breastfeeding Duration",
+      "url": "https://clinicaltrials.gov/study/NCT07569172",
       "evidence": "Registered interventional study (no results yet)",
       "evidenceStars": 0
     },
@@ -203,20 +239,11 @@ window.AD_RESEARCH = {
       "evidenceStars": 0
     },
     {
-      "title": "Mechanisms of Progression of Atopic Dermatitis to Asthma in Children",
+      "title": "A Trial to Evaluate the Efficacy and Safety of Tralokinumab in Combination With Topical Corticosteroids in Children and Infants With Moderate-to-severe Atopic Dermatitis",
       "status": "Recruiting",
-      "date": "2026-12-14",
-      "conditions": "Allergic Disease, Asthma, Atopic Dermatitis",
-      "url": "https://clinicaltrials.gov/study/NCT07990580",
-      "evidence": "Registered observational study (no results yet)",
-      "evidenceStars": 0
-    },
-    {
-      "title": "Study of ATI-1777 in Participants 12 to 65 Years Old With Mild to Severe Atopic Dermatitis",
-      "status": "Completed",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "conditions": "Atopic Dermatitis",
-      "url": "https://clinicaltrials.gov/study/NCT05432596",
+      "url": "https://clinicaltrials.gov/study/NCT06311682",
       "evidence": "Registered interventional study (no results yet)",
       "evidenceStars": 0
     },
@@ -230,61 +257,142 @@ window.AD_RESEARCH = {
       "evidenceStars": 0
     },
     {
-      "title": "A Study to Learn About Study Medicine Called PF-08049820 in People With Eczema",
+      "title": "Study of ATI-1777 in Participants 12 to 65 Years Old With Mild to Severe Atopic Dermatitis",
+      "status": "Completed",
+      "date": "2026-12-14",
+      "conditions": "Atopic Dermatitis",
+      "url": "https://clinicaltrials.gov/study/NCT05432596",
+      "evidence": "Registered interventional study (no results yet)",
+      "evidenceStars": 0
+    },
+    {
+      "title": "Mechanisms of Progression of Atopic Dermatitis to Asthma in Children",
+      "status": "Recruiting",
+      "date": "2026-12-14",
+      "conditions": "Allergic Disease, Asthma, Atopic Dermatitis",
+      "url": "https://clinicaltrials.gov/study/NCT07990580",
+      "evidence": "Registered observational study (no results yet)",
+      "evidenceStars": 0
+    },
+    {
+      "title": "A Study to Learn About the Study Medicine (Called Cibinqo) in People With Atopic Dermatitis",
       "status": "Recruiting",
       "date": "2026-12-11",
-      "conditions": "Atopic Dermatitis, Eczema, Atopic",
-      "url": "https://clinicaltrials.gov/study/NCT07216027",
-      "evidence": "Registered interventional study (no results yet)",
-      "evidenceStars": 0
-    },
-    {
-      "title": "A Study of How Safe Abrocitinib (CIBINQO) is in Pregnant Women and Their Offspring",
-      "status": "Recruiting",
-      "date": "2026-12-11",
-      "conditions": "Atopic Dermatitis",
-      "url": "https://clinicaltrials.gov/study/NCT05721937",
+      "conditions": "Dermatitis, Atopic",
+      "url": "https://clinicaltrials.gov/study/NCT05391061",
       "evidence": "Registered observational study (no results yet)",
-      "evidenceStars": 0
-    },
-    {
-      "title": "Opzelura Experience Study",
-      "status": "Not Yet Recruiting",
-      "date": "2026-12-11",
-      "conditions": "Atopic Dermatitis",
-      "url": "https://clinicaltrials.gov/study/NCT07661979",
-      "evidence": "Registered interventional study (no results yet)",
-      "evidenceStars": 0
-    },
-    {
-      "title": "LANDSCAPE: Demographics and Treatment Patterns of Patients With Immune-Mediated Inflammatory Skin Diseases in Italian Clinical Practice",
-      "status": "Active Not Recruiting",
-      "date": "2026-12-11",
-      "conditions": "Psoriasis, Atopic Dermatitis, Vitiligo",
-      "url": "https://clinicaltrials.gov/study/NCT07336641",
-      "evidence": "Registered observational study (no results yet)",
-      "evidenceStars": 0
-    },
-    {
-      "title": "A Longitudinal Observational Study of Patients Undergoing Therapy for IMISC",
-      "status": "Active Not Recruiting",
-      "date": "2026-12-11",
-      "conditions": "Atopic Dermatitis, Alopecia Areata, Hidradenitis Suppurativa",
-      "url": "https://clinicaltrials.gov/study/NCT03661866",
-      "evidence": "Registered observational study (no results yet)",
-      "evidenceStars": 0
-    },
-    {
-      "title": "Xerosis and Use of Topical Moisturizer",
-      "status": "Active Not Recruiting",
-      "date": "2026-12-11",
-      "conditions": "Xerosis Due to Atopic Dermatitis",
-      "url": "https://clinicaltrials.gov/study/NCT04341623",
-      "evidence": "Registered interventional study (no results yet)",
       "evidenceStars": 0
     }
   ],
   "archivePapers": [
+    {
+      "title": "Laser Scan Microscopy in Atopic Dermatitis: Correlation With Skin Physiology and Clinical Severity",
+      "journal": "Journal of biophotonics",
+      "date": "2026 Dec",
+      "authors": "Celikoglu M, Yang X, Fluhr JW et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194483/",
+      "evidence": "Research article",
+      "evidenceStars": 3
+    },
+    {
+      "title": "Real-world effectiveness of Lebrikizumab in atopic dermatitis patients at 6 months: results from the PPD™ CorEvitas™ AD registry in the United States and Canada",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Simpson EL, Prajapati VH, McCann W et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193455/",
+      "evidence": "Research article",
+      "evidenceStars": 3
+    },
+    {
+      "title": "The association between total IgE and treatment efficacy in atopic dermatitis: a systematic review",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Cooke S, Strege K, Kolli S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193454/",
+      "evidence": "Systematic review / meta-analysis",
+      "evidenceStars": 5
+    },
+    {
+      "title": "Efficacy and safety of amlitelimab, a nondepleting anti-OX40 ligand antibody, in combination with topical therapy in participants with moderate-to-severe atopic dermatitis: 24-week results from the SHORE phase 3 trial",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Simpson E, Weidinger S, Cameron M et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193453/",
+      "evidence": "Research article",
+      "evidenceStars": 3
+    },
+    {
+      "title": "Lebrikizumab in real-world North American practice: preliminary week 24 outcomes from the ADjoy prospective observational study in moderate to severe atopic dermatitis",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Soung J, Prajapati VH, Waibel J et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193452/",
+      "evidence": "Observational study",
+      "evidenceStars": 3
+    },
+    {
+      "title": "Exploring the immunomodulatory effects of GLP-1 receptor agonists in atopic dermatitis: a clinical and mechanistic perspective",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Dresner J, Wang J",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193451/",
+      "evidence": "Research article",
+      "evidenceStars": 3
+    },
+    {
+      "title": "Amlitelimab monotherapy improves clinician-reported outcomes and patient-reported outcomes in moderate-to-severe atopic dermatitis: pooled post hoc results from the phase 3 COAST 1 and COAST 2 trials",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Hong HC, Simpson E, Song EJ et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193450/",
+      "evidence": "Research article",
+      "evidenceStars": 3
+    },
+    {
+      "title": "Tralokinumab treatment in patients with atopic dermatitis and moderate-to-severe hand involvement: results from the 32-week phase 3b ADHAND trial",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Ehst B, Warren RB, Hong HC et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193449/",
+      "evidence": "Research article",
+      "evidenceStars": 3
+    },
+    {
+      "title": "Predictors of response in patients with moderate-to-severe atopic dermatitis who required more than 16 weeks to achieve EASI-75 or IGA 0/1 with continued lebrikizumab treatment: pooled results from the ADvocate phase 3 trials",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Blauvelt A, Gold LS, Silverberg JI et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193448/",
+      "evidence": "Research article",
+      "evidenceStars": 3
+    },
+    {
+      "title": "Safety of delgocitinib cream in adult patients with chronic hand eczema (CHE): pooled analysis of five phase 2b and phase 3 trials",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Bissonnette R, Agner T, Giménez-Arnau AM et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193447/",
+      "evidence": "Research article",
+      "evidenceStars": 3
+    },
+    {
+      "title": "Efficacy of amlitelimab in improving hand eczema in moderate-to-severe atopic dermatitis: results from COAST-1, COAST-2, and SHORE phase 3 trials",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Stein Gold L, Merola JF, Bunick CG et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193446/",
+      "evidence": "Research article",
+      "evidenceStars": 3
+    },
+    {
+      "title": "Indirect comparison of targeted monotherapies without corticosteroids for adults with moderate-to-severe atopic dermatitis: an updated network meta-analysis of optimal treatment targets based on AHEAD recommendations",
+      "journal": "The British journal of dermatology",
+      "date": "2026 Dec 16",
+      "authors": "Silverberg JI, Hong HC, Bunick CG et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193445/",
+      "evidence": "Systematic review / meta-analysis",
+      "evidenceStars": 5
+    },
     {
       "title": "Investigator's Global Assessment and Pruritus for Initial Screening of Uncontrolled Atopic Dermatitis at the First Specialist Visit: A Cross-Sectional Study",
       "journal": "Dermatology and therapy",
@@ -3897,11 +4005,47 @@ window.AD_RESEARCH = {
   ],
   "archiveTrials": [
     {
-      "title": "A Trial to Evaluate the Efficacy and Safety of Tralokinumab in Combination With Topical Corticosteroids in Children and Infants With Moderate-to-severe Atopic Dermatitis",
+      "title": "Effects of Treatments on Atopic Dermatitis",
       "status": "Recruiting",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
+      "conditions": "Eczema, Dermatitis, Skin Diseases, Genetic",
+      "url": "https://clinicaltrials.gov/study/NCT01631617",
+      "evidence": "Registered interventional study (no results yet)",
+      "evidenceStars": 0
+    },
+    {
+      "title": "A Study to Investigate Safety and Efficacy of Tapinarof Cream, 1% in Participants Ages 3 Months to < 24 Months With Atopic Dermatitis",
+      "status": "Active Not Recruiting",
+      "date": "2026-12-16",
       "conditions": "Atopic Dermatitis",
-      "url": "https://clinicaltrials.gov/study/NCT06311682",
+      "url": "https://clinicaltrials.gov/study/NCT07265479",
+      "evidence": "Registered interventional study (no results yet)",
+      "evidenceStars": 0
+    },
+    {
+      "title": "A Study Evaluating TRIV-573 in Atopic Dermatitis",
+      "status": "Recruiting",
+      "date": "2026-12-16",
+      "conditions": "Atopic Dermatitis",
+      "url": "https://clinicaltrials.gov/study/NCT07782333",
+      "evidence": "Registered interventional study (no results yet)",
+      "evidenceStars": 0
+    },
+    {
+      "title": "Safety, Tolerability, and Pharmacokinetics of GR1802 Injection in Adolescents and Children With Moderate-to-Severe Atopic Dermatitis",
+      "status": "Active Not Recruiting",
+      "date": "2026-12-16",
+      "conditions": "Atopic Dermatitis (AD)",
+      "url": "https://clinicaltrials.gov/study/NCT07997678",
+      "evidence": "Registered interventional study (no results yet)",
+      "evidenceStars": 0
+    },
+    {
+      "title": "Improved Child Nutrition and Development Through Social Transfers",
+      "status": "Recruiting",
+      "date": "2026-12-16",
+      "conditions": "Breastfeeding, Breastfeeding Education, Breastfeeding Duration",
+      "url": "https://clinicaltrials.gov/study/NCT07569172",
       "evidence": "Registered interventional study (no results yet)",
       "evidenceStars": 0
     },
@@ -3924,11 +4068,20 @@ window.AD_RESEARCH = {
       "evidenceStars": 0
     },
     {
-      "title": "Mechanisms of Progression of Atopic Dermatitis to Asthma in Children",
+      "title": "A Trial to Evaluate the Efficacy and Safety of Tralokinumab in Combination With Topical Corticosteroids in Children and Infants With Moderate-to-severe Atopic Dermatitis",
+      "status": "Recruiting",
+      "date": "2026-12-15",
+      "conditions": "Atopic Dermatitis",
+      "url": "https://clinicaltrials.gov/study/NCT06311682",
+      "evidence": "Registered interventional study (no results yet)",
+      "evidenceStars": 0
+    },
+    {
+      "title": "Natural History and Genetics of Food Allergy and Related Conditions",
       "status": "Recruiting",
       "date": "2026-12-14",
-      "conditions": "Allergic Disease, Asthma, Atopic Dermatitis",
-      "url": "https://clinicaltrials.gov/study/NCT07990580",
+      "conditions": "Food Allergy, Loeys-Dietz Syndrome, Atopic Dermatitis",
+      "url": "https://clinicaltrials.gov/study/NCT02504853",
       "evidence": "Registered observational study (no results yet)",
       "evidenceStars": 0
     },
@@ -3942,11 +4095,20 @@ window.AD_RESEARCH = {
       "evidenceStars": 0
     },
     {
-      "title": "Natural History and Genetics of Food Allergy and Related Conditions",
+      "title": "Mechanisms of Progression of Atopic Dermatitis to Asthma in Children",
       "status": "Recruiting",
       "date": "2026-12-14",
-      "conditions": "Food Allergy, Loeys-Dietz Syndrome, Atopic Dermatitis",
-      "url": "https://clinicaltrials.gov/study/NCT02504853",
+      "conditions": "Allergic Disease, Asthma, Atopic Dermatitis",
+      "url": "https://clinicaltrials.gov/study/NCT07990580",
+      "evidence": "Registered observational study (no results yet)",
+      "evidenceStars": 0
+    },
+    {
+      "title": "A Study to Learn About the Study Medicine (Called Cibinqo) in People With Atopic Dermatitis",
+      "status": "Recruiting",
+      "date": "2026-12-11",
+      "conditions": "Dermatitis, Atopic",
+      "url": "https://clinicaltrials.gov/study/NCT05391061",
       "evidence": "Registered observational study (no results yet)",
       "evidenceStars": 0
     },
@@ -4014,15 +4176,6 @@ window.AD_RESEARCH = {
       "evidenceStars": 0
     },
     {
-      "title": "A Study to Learn About the Study Medicine (Called Cibinqo) in People With Atopic Dermatitis",
-      "status": "Recruiting",
-      "date": "2026-12-11",
-      "conditions": "Dermatitis, Atopic",
-      "url": "https://clinicaltrials.gov/study/NCT05391061",
-      "evidence": "Registered observational study (no results yet)",
-      "evidenceStars": 0
-    },
-    {
       "title": "A Long-term Study of the Medicine Called Abrocitinib in Children Aged 2 Years and Older With Moderate to Severe Eczema",
       "status": "Recruiting",
       "date": "2026-12-11",
@@ -4037,15 +4190,6 @@ window.AD_RESEARCH = {
       "date": "2026-12-10",
       "conditions": "Atopic Dermatitis (AD), Eczema",
       "url": "https://clinicaltrials.gov/study/NCT07453602",
-      "evidence": "Registered interventional study (no results yet)",
-      "evidenceStars": 0
-    },
-    {
-      "title": "Effects of Treatments on Atopic Dermatitis",
-      "status": "Recruiting",
-      "date": "2026-12-10",
-      "conditions": "Eczema, Dermatitis, Skin Diseases, Genetic",
-      "url": "https://clinicaltrials.gov/study/NCT01631617",
       "evidence": "Registered interventional study (no results yet)",
       "evidenceStars": 0
     },
@@ -4635,15 +4779,6 @@ window.AD_RESEARCH = {
       "evidenceStars": 0
     },
     {
-      "title": "A Study to Investigate Safety and Efficacy of Tapinarof Cream, 1% in Participants Ages 3 Months to < 24 Months With Atopic Dermatitis",
-      "status": "Active Not Recruiting",
-      "date": "2026-11-10",
-      "conditions": "Atopic Dermatitis",
-      "url": "https://clinicaltrials.gov/study/NCT07265479",
-      "evidence": "Registered interventional study (no results yet)",
-      "evidenceStars": 0
-    },
-    {
       "title": "Efficacy and Safety of Polisorb® MP in the Complex Therapy of Patients With Atopic Dermatitis",
       "status": "Completed",
       "date": "2026-11-10",
@@ -4938,15 +5073,6 @@ window.AD_RESEARCH = {
       "conditions": "Atopic Dermatitis",
       "url": "https://clinicaltrials.gov/study/NCT07904546",
       "evidence": "Registered observational study (no results yet)",
-      "evidenceStars": 0
-    },
-    {
-      "title": "A Study Evaluating TRIV-573 in Atopic Dermatitis",
-      "status": "Recruiting",
-      "date": "2026-10-28",
-      "conditions": "Atopic Dermatitis",
-      "url": "https://clinicaltrials.gov/study/NCT07782333",
-      "evidence": "Registered interventional study (no results yet)",
       "evidenceStars": 0
     },
     {
